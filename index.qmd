@@ -1,0 +1,57 @@
+---
+title: "Bradley Day"
+subtitle: "MSci Physics with Astrophysics Student"
+title-block-banner: Banner.png
+page-layout: full
+toc: false
+about:
+  template: solana
+  image-alt: The Orion nebula (M42) imaged from Bristol on 25/02/2026. Original Content.
+  links: 
+    - icon: envelope
+      text: Email
+      href: mailto:bradley.a.d.day42@gmail.com
+    - icon: github
+      text: GitHub
+      href: https://github.com/BradADDay
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/bradley-day-326114385/
+    - text: CV
+      href: ./BradleyDay_CV.pdf
+fontcolor: white
+linkcolor: white
+toc-location: left
+toccolor: black
+---
+
+<style>
+
+#title-block-header {
+  margin-block-end: 1rem;
+  position: relative;
+  margin-top: -1px;
+  height: 210px;
+}
+
+.quarto-title-banner {
+  margin-block-end: 0rem;
+  position: relative;
+  margin-top: 0px;
+  height: 100%;
+  padding-top: 130px;
+  padding-bottom: 10px;
+}
+
+</style>
+
+## [Astrophotography](astrophotography.qmd)
+
+I am an amateur astrophotographer based in Bristol, UK and use this section of this website to share images I take. 
+
+## [Wiki](https://github.com/BradADDay/BradADDay/wiki)
+
+I host a wiki on Github detailing software that I use, tips and tricks, and other pieces of trivia.
+
+
+

@@ -1,0 +1,25 @@
+project:
+  type: website
+
+website:
+  title: "Bradley Day"
+  image: "2026-02-25_OrionNebula.png"
+  navbar:
+    style: "floating"
+    search: True
+    left:
+      - astrophotography.qmd
+      - icon: wiki
+        text: Wiki
+        href: https://github.com/BradADDay/BradADDay/wiki
+
+format:
+  html:
+    theme:
+      - lux
+      - styles.scss
+    # css: styles.scss
+    toc: true
+
+
+

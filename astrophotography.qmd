@@ -1,0 +1,48 @@
+---
+title: "Astrophotography"
+format:
+  html:
+    theme: 
+        - lux
+        - astrophotography.scss
+fontcolor: white
+linkcolor: white
+toc-location: left
+toccolor: black
+---
+
+<style>
+.list-group-item.active, .list-group-item.active:focus, .list-group-item.active:hover {
+    background-color: white;
+}
+</style>
+
+I am an amateur astrophotographer based in the city of Bristol, UK. Below is a collection of images I have taken over time which will be updated as I take more.
+
+### M42 (The Orion Nebula)
+#### 2026-02-25
+
+![This is my favourite image that I've taken so far. Pictured in the centre is M42 aka the Orion Nebula, a large region of star formation located in the centre of the sword of the [Orion Constellation](https://en.wikipedia.org/wiki/Orion_(constellation)). This image was taken in Bristol, United Kingdom.](astrophotography/2026-02-25_OrionNebulaColourBoost.jpg){fig-align="center" width=80%}
+
+## The Solar System
+
+In this section are a collection of images of solar system objects and events.
+
+### The Moon
+#### 2025-08
+
+![Here is my favourite image I've taken of the moon. The deep orange glow gives the moon a brilliant pop of colour and the craters along the terminator can be seen with crisp detail.](astrophotography/2025_Moon.jpg){fig-align="center" width=80%}
+
+### Saturn
+#### 2026-11-13
+
+![](astrophotography/2026-11-13_Saturn.png){fig-align="center" width=50%}
+
+### Jupiter
+#### 2026-03-04
+
+![](astrophotography/2026-03-04_Jupiter.png){fig-align="center" width=50%}
+
+### Solar Eclipse 2026
+
+![](astrophotography/2026_Eclipse.png){fig-align="center" width=80%}
