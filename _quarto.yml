@@ -8,6 +8,7 @@ website:
     style: "floating"
     search: True
     left:
+      - about.qmd
       - astrophotography.qmd
       - icon: wiki
         text: Wiki

@@ -45,6 +45,10 @@ toccolor: black
 
 </style>
 
+## [About](about.qmd)
+
+About me.
+
 ## [Astrophotography](astrophotography.qmd)
 
 I am an amateur astrophotographer based in Bristol, UK and use this section of this website to share images I take. 

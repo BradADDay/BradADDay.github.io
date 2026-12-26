@@ -1,0 +1,162 @@
+---
+title: "About"
+format:
+  html:
+    theme: 
+        - lux
+        - astrophotography.scss
+fontcolor: white
+linkcolor: white
+toc-location: left
+toccolor: black
+---
+
+I am a final year student at the University of Bristol studying MSci Physics with Astrophysics. My research interests include high energy astrophysics and black holes. 
+
+I am currently working on my dissertation project with Professor Andrew Young studying the X-Ray emission from active galactic nuclei in order to probe the effects of the black hole on its surrounding environment.
+
+---
+
+## Education
+
+### MSci Physics with Astrophysics - the University of Bristol,  2023 − Present
+
+- Expecting to achieve a first-class degree.
+- Planet formation, stellar evolution, and galactic processes.
+- Programming skills through various coding projects and in collaborative laboratory environments.
+- Led an eight person group research project in quantum mechanical interaction free measurement managing the editing, administration and leading team discussions.
+
+### A-levels - SGS College, 2021 − 2023
+
+- Mathematics (A*), further mathematics (A) and physics (A). AS-level qualification in psychology (A).
+
+---
+
+## Research
+
+### Astrophysics Research Internship at the University of Bristol, Summer 2026
+
+- An eight-week project co-funded by the Royal Astronomical Society and the University of Bristol.
+- Involved using the relativistic ray-tracing software Gradus.jl and emission line fitting to investigate whether deviations from the standard Kerr description of a black hole could provide better physical models.
+- Produced a spectral model using the Johannsen metric to model emission lines from the Broad line region of AGN, allowing for the variation of two deformation parameters simultaneously.
+- Designed an algorithm to restrict the produced model to physically allowed spacetimes.
+- Wrote a guide on data reduction for the XRISM X-ray telescope.
+- Presented the project outputs to a group of academics and PhD students in the Bristol astrophysics
+group.
+- The produced model, algorithm and research outputs are hosted open source at <https://github.com/BradADDay/2026SummerInternship>.
+
+### Msci Final Year Project - X-raying Active Galactic Nuclei, 2026 − Present
+
+- Investigating the relativistic broadening of reflection spectrum features from active galactic nuclei.
+- Working with XMM-Newton data using a fully automated reduction pipeline I developed in Bash and Python.
+- Aiming to produce a database compiling XMM-Newton observations of active galactic nuclei and measurements of the black hole spin, inclination etc.
+- Project outputs hosted open-source at <https://github.com/phajy/project-iron-lines>.
+
+### Anomaly Detection in Euclid Data with Machine Learning, 2026 − Present
+
+- Using machine learning to handle the large amount of data present in the Euclid Q1 data release.
+- Researching techniques including clustering, Autoencoders, and Isolation Forest.
+
+### Galaxy Classification with Machine Learning, 2026
+
+- Developed a convolutional neural network to classify galaxy images from the Sloan Digital Sky Survey.
+- Achieved prediction accuracies of ∼ 90% for features including the presence and number of spiral arms.
+
+---
+
+## Work Experience
+
+### Front of House Team Member at Wagamama Cribbs Causeway, 2022-2025
+
+- Working part time as a host and server alongside full time studies.
+- Involved problem solving in a fast-paced environment to ensure efficient turnover during peak times while maintaining a positive atmosphere and guest satisfaction.
+- Hosting involved monitoring the entire restaurant floor and collaborating with other staff to ensure that the restaurant ran smoothly.
+
+### Peer Support at SGS Sixth Form, 2023
+
+- Volunteer work supporting younger students in A-Level and GCSE maths during the second year of A-levels, alongside full time studies.
+- Included both one-on-one tutoring and helping a group of students during GCSE maths lessons.
+- Provided tailored support to each student, breaking down difficult concepts in a way that was easy to grasp.
+
+### Bristol Cathedral 2022
+
+- Completed a week of work experience at Bristol Cathedral in different roles including administra-
+tion, maintenance and welcoming.
+
+---
+
+## Awards & Funding
+
+### RAS Undergraduate Bursary 2026
+- Awarded funding to complete a research internship with Mr. Darius Michiezi at the University of
+Bristol.
+
+---
+
+## Skills
+
+:::{.grid}
+
+:::{.g-col-4}
+**Programming**
+:::
+
+:::{.g-col-8}
+Python, Julia, Bash
+:::
+
+:::{.g-col-4}
+**Scientific Python**
+:::
+
+:::{.g-col-8}
+AstroPy, NumPy, PyTorch, SciPy
+:::
+
+:::{.g-col-4}
+**X-ray analysis**
+:::
+
+:::{.g-col-8}
+HEASoft, XSPEC, SAS (XMM-Newton)
+:::
+
+:::{.g-col-4}
+**Modelling**
+:::
+
+:::{.g-col-8}
+GR ray tracing and reflection modelling (Gradus.jl), spectral fitting
+:::
+
+:::{.g-col-4}
+**Tools**
+:::
+
+:::{.g-col-8}
+Git, Linux (Primary OS), LaTeX, HPC (BluePebble), Microsoft packages
+:::
+
+:::
+
+---
+
+## Personal Projects & Outreach
+
+### Public Solar Telescope Observation, Summer 2026
+
+- Hosted a solar telescope observation session for the 2026 partial Solar eclipse.
+- Involved risk assessments, maintaining equipment and showing people how to safely use a telescope.
+
+### Solar Rotation Project, Summer 2025
+
+- Used the motion of sunspots to measure the rotational period of the Sun.
+- Involved automated image processing and data analysis with python.
+
+### Personal Python Library, 2025
+
+- Created a personal library of utility functions for python.
+
+### Electronics Repair, Various
+
+- Repaired electronic devices including electronic instruments and personal computers. This skill has yielded a wealth of experience in technological troubleshooting.

@@ -1,5 +1,5 @@
 /*-- scss:defaults --*/
-$h1-font-size: 4rem !default;
+$h1-font-size: 2.5rem !default;
 $h1-font-color: white !default;
 $h2-font-size:          1.6rem !default;
 $headings-font-weight:  500 !default;
@@ -10,6 +10,14 @@ $body-bg: rgba(20, 20, 20, 1) !default;
 h1, h2, h3, h4, h5, h6 {
   text-shadow: -1px -1px 0 rgba(0, 0, 0, .3);
   color: white;
+}
+
+h4 {
+    margin-top: 0px;
+}
+
+h3 {
+    margin-bottom: 5px;
 }
 
 .list-group-item.active, .list-group-item.active:focus, .list-group-item.active:hover {

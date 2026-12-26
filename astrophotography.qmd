@@ -11,13 +11,9 @@ toc-location: left
 toccolor: black
 ---
 
-<style>
-.list-group-item.active, .list-group-item.active:focus, .list-group-item.active:hover {
-    background-color: white;
-}
-</style>
-
 I am an amateur astrophotographer based in the city of Bristol, UK. Below is a collection of images I have taken over time which will be updated as I take more.
+
+## Featured Photo
 
 ### M42 (The Orion Nebula)
 #### 2026-02-25
@@ -36,13 +32,46 @@ In this section are a collection of images of solar system objects and events.
 ### Saturn
 #### 2026-11-13
 
-![](astrophotography/2026-11-13_Saturn.png){fig-align="center" width=50%}
+![This image was taken from a 1-minute exposure that was unfortunately cut short due to clouds.](astrophotography/2026-11-13_Saturn.png){fig-align="center" width=50%}
 
 ### Jupiter
 #### 2026-03-04
 
 ![](astrophotography/2026-03-04_Jupiter.png){fig-align="center" width=50%}
 
-### Solar Eclipse 2026
+### Solar Eclipse
+#### 2026-08-12
 
-![](astrophotography/2026_Eclipse.png){fig-align="center" width=80%}
+![I hosted an observation party for the summer 2026 partial solar eclipse and managed to capture the tail end of it through my telescope. This is a composite of the best images from that day.](astrophotography/2026_Eclipse.png){fig-align="center" width=80%}
+
+## My Equipment
+
+
+::: {.list-table}
+
+- - Instrument
+  - Details
+
+- - Telescope
+  - SkyWatcher Explorer 150P
+
+- - Mount 
+  - Skywatcher EQ3-2
+
+- - Camera
+  - My mobile phone (Samsung Galaxy S21 FE) mounted using the Celestron NexYZ 3-Axis Universal Smartphone Adapter
+
+- - Motor Drive
+  - Skywatcher EQ3-2 Enhanced Dual Axis Motor Drives
+
+- - Optics
+  - Ursa Major FMC Flatfield 25mm
+
+- - 
+  - Ursa Major FMC Flatfield 5.5mm
+
+- - 
+  - Skywatcher x2 Deluxe Achromatic Barlow Lens
+
+:::
+
