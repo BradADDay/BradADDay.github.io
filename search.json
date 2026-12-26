@@ -81,14 +81,21 @@
     "href": "index.html",
     "title": "Bradley Day",
     "section": "",
-    "text": "I am an amateur astrophotographer based in Bristol, UK and use this section of this website to share images I take."
+    "text": "About me."
+  },
+  {
+    "objectID": "index.html#about",
+    "href": "index.html#about",
+    "title": "Bradley Day",
+    "section": "",
+    "text": "About me."
   },
   {
     "objectID": "index.html#astrophotography",
     "href": "index.html#astrophotography",
     "title": "Bradley Day",
-    "section": "",
-    "text": "I am an amateur astrophotographer based in Bristol, UK and use this section of this website to share images I take."
+    "section": "Astrophotography",
+    "text": "Astrophotography\nI am an amateur astrophotographer based in Bristol, UK and use this section of this website to share images I take."
   },
   {
     "objectID": "index.html#wiki",
