@@ -7,11 +7,74 @@
     "text": "I am an amateur astrophotographer based in the city of Bristol, UK. Below is a collection of images I have taken over time which will be updated as I take more."
   },
   {
+    "objectID": "astrophotography.html#featured-photo",
+    "href": "astrophotography.html#featured-photo",
+    "title": "Astrophotography",
+    "section": "Featured Photo",
+    "text": "Featured Photo\n\nM42 (The Orion Nebula)\n\n2026-02-25\n\n\n\nThis is my favourite image that I’ve taken so far. Pictured in the centre is M42 aka the Orion Nebula, a large region of star formation located in the centre of the sword of the Orion Constellation. This image was taken in Bristol, United Kingdom."
+  },
+  {
     "objectID": "astrophotography.html#the-solar-system",
     "href": "astrophotography.html#the-solar-system",
     "title": "Astrophotography",
     "section": "The Solar System",
-    "text": "The Solar System\nIn this section are a collection of images of solar system objects and events.\n\nThe Moon\n\n2025-08\n\n\n\nHere is my favourite image I’ve taken of the moon. The deep orange glow gives the moon a brilliant pop of colour and the craters along the terminator can be seen with crisp detail.\n\n\n\n\n\nSaturn\n\n2026-11-13\n\n\n\n\n\n\n\n\nJupiter\n\n2026-03-04\n\n\n\n\n\n\n\n\nSolar Eclipse 2026"
+    "text": "The Solar System\nIn this section are a collection of images of solar system objects and events.\n\nThe Moon\n\n2025-08\n\n\n\nHere is my favourite image I’ve taken of the moon. The deep orange glow gives the moon a brilliant pop of colour and the craters along the terminator can be seen with crisp detail.\n\n\n\n\n\nSaturn\n\n2026-11-13\n\n\n\nThis image was taken from a 1-minute exposure that was unfortunately cut short due to clouds.\n\n\n\n\n\nJupiter\n\n2026-03-04\n\n\n\n\n\n\n\n\nSolar Eclipse\n\n2026-08-12\n\n\n\nI hosted an observation party for the summer 2026 partial solar eclipse and managed to capture the tail end of it through my telescope. This is a composite of the best images from that day."
+  },
+  {
+    "objectID": "astrophotography.html#my-equipment",
+    "href": "astrophotography.html#my-equipment",
+    "title": "Astrophotography",
+    "section": "My Equipment",
+    "text": "My Equipment\n\n\n\nInstrument\nDetails\n\n\n\n\nTelescope\nSkyWatcher Explorer 150P\n\n\nMount\nSkywatcher EQ3-2\n\n\nCamera\nMy mobile phone (Samsung Galaxy S21 FE) mounted using the Celestron NexYZ 3-Axis Universal Smartphone Adapter\n\n\nMotor Drive\nSkywatcher EQ3-2 Enhanced Dual Axis Motor Drives\n\n\nOptics\nUrsa Major FMC Flatfield 25mm\n\n\n\nUrsa Major FMC Flatfield 5.5mm\n\n\n\nSkywatcher x2 Deluxe Achromatic Barlow Lens"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "I am a final year student at the University of Bristol studying MSci Physics with Astrophysics. My research interests include high energy astrophysics and black holes.\nI am currently working on my dissertation project with Professor Andrew Young studying the X-Ray emission from active galactic nuclei in order to probe the effects of the black hole on its surrounding environment."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About",
+    "section": "Education",
+    "text": "Education\n\nMSci Physics with Astrophysics - the University of Bristol, 2023 − Present\n\nExpecting to achieve a first-class degree.\nPlanet formation, stellar evolution, and galactic processes.\nProgramming skills through various coding projects and in collaborative laboratory environments.\nLed an eight person group research project in quantum mechanical interaction free measurement managing the editing, administration and leading team discussions.\n\n\n\nA-levels - SGS College, 2021 − 2023\n\nMathematics (A*), further mathematics (A) and physics (A). AS-level qualification in psychology (A)."
+  },
+  {
+    "objectID": "about.html#research",
+    "href": "about.html#research",
+    "title": "About",
+    "section": "Research",
+    "text": "Research\n\nAstrophysics Research Internship at the University of Bristol, Summer 2026\n\nAn eight-week project co-funded by the Royal Astronomical Society and the University of Bristol.\nInvolved using the relativistic ray-tracing software Gradus.jl and emission line fitting to investigate whether deviations from the standard Kerr description of a black hole could provide better physical models.\nProduced a spectral model using the Johannsen metric to model emission lines from the Broad line region of AGN, allowing for the variation of two deformation parameters simultaneously.\nDesigned an algorithm to restrict the produced model to physically allowed spacetimes.\nWrote a guide on data reduction for the XRISM X-ray telescope.\nPresented the project outputs to a group of academics and PhD students in the Bristol astrophysics group.\nThe produced model, algorithm and research outputs are hosted open source at https://github.com/BradADDay/2026SummerInternship.\n\n\n\nMsci Final Year Project - X-raying Active Galactic Nuclei, 2026 − Present\n\nInvestigating the relativistic broadening of reflection spectrum features from active galactic nuclei.\nWorking with XMM-Newton data using a fully automated reduction pipeline I developed in Bash and Python.\nAiming to produce a database compiling XMM-Newton observations of active galactic nuclei and measurements of the black hole spin, inclination etc.\nProject outputs hosted open-source at https://github.com/phajy/project-iron-lines.\n\n\n\nAnomaly Detection in Euclid Data with Machine Learning, 2026 − Present\n\nUsing machine learning to handle the large amount of data present in the Euclid Q1 data release.\nResearching techniques including clustering, Autoencoders, and Isolation Forest.\n\n\n\nGalaxy Classification with Machine Learning, 2026\n\nDeveloped a convolutional neural network to classify galaxy images from the Sloan Digital Sky Survey.\nAchieved prediction accuracies of ∼ 90% for features including the presence and number of spiral arms."
+  },
+  {
+    "objectID": "about.html#work-experience",
+    "href": "about.html#work-experience",
+    "title": "About",
+    "section": "Work Experience",
+    "text": "Work Experience\n\nFront of House Team Member at Wagamama Cribbs Causeway, 2022-2025\n\nWorking part time as a host and server alongside full time studies.\nInvolved problem solving in a fast-paced environment to ensure efficient turnover during peak times while maintaining a positive atmosphere and guest satisfaction.\nHosting involved monitoring the entire restaurant floor and collaborating with other staff to ensure that the restaurant ran smoothly.\n\n\n\nPeer Support at SGS Sixth Form, 2023\n\nVolunteer work supporting younger students in A-Level and GCSE maths during the second year of A-levels, alongside full time studies.\nIncluded both one-on-one tutoring and helping a group of students during GCSE maths lessons.\nProvided tailored support to each student, breaking down difficult concepts in a way that was easy to grasp.\n\n\n\nBristol Cathedral 2022\n\nCompleted a week of work experience at Bristol Cathedral in different roles including administra- tion, maintenance and welcoming."
+  },
+  {
+    "objectID": "about.html#awards-funding",
+    "href": "about.html#awards-funding",
+    "title": "About",
+    "section": "Awards & Funding",
+    "text": "Awards & Funding\n\nRAS Undergraduate Bursary 2026\n\nAwarded funding to complete a research internship with Mr. Darius Michiezi at the University of Bristol."
+  },
+  {
+    "objectID": "about.html#skills",
+    "href": "about.html#skills",
+    "title": "About",
+    "section": "Skills",
+    "text": "Skills\n\n\nProgramming\n\n\nPython, Julia, Bash\n\n\nScientific Python\n\n\nAstroPy, NumPy, PyTorch, SciPy\n\n\nX-ray analysis\n\n\nHEASoft, XSPEC, SAS (XMM-Newton)\n\n\nModelling\n\n\nGR ray tracing and reflection modelling (Gradus.jl), spectral fitting\n\n\nTools\n\n\nGit, Linux (Primary OS), LaTeX, HPC (BluePebble), Microsoft packages"
+  },
+  {
+    "objectID": "about.html#personal-projects-outreach",
+    "href": "about.html#personal-projects-outreach",
+    "title": "About",
+    "section": "Personal Projects & Outreach",
+    "text": "Personal Projects & Outreach\n\nPublic Solar Telescope Observation, Summer 2026\n\nHosted a solar telescope observation session for the 2026 partial Solar eclipse.\nInvolved risk assessments, maintaining equipment and showing people how to safely use a telescope.\n\n\n\nSolar Rotation Project, Summer 2025\n\nUsed the motion of sunspots to measure the rotational period of the Sun.\nInvolved automated image processing and data analysis with python.\n\n\n\nPersonal Python Library, 2025\n\nCreated a personal library of utility functions for python.\n\n\n\nElectronics Repair, Various\n\nRepaired electronic devices including electronic instruments and personal computers. This skill has yielded a wealth of experience in technological troubleshooting."
   },
   {
     "objectID": "index.html",
